@@ -191,7 +191,7 @@ const HomeSection = (props) => (
           <Button
             variant="hero"
             size="xl"
-            onClick={() => props.fetchQuestions("easy")}
+            onClick={() => props.fetchQuestions("Easy")}
             class="w-full bg-white/20 hover:bg-white/30 backdrop-blur-sm border border-white/30"
           >
             <Zap class="mr-2 h-5 w-5" />
@@ -201,7 +201,7 @@ const HomeSection = (props) => (
           <Button
             variant="hero"
             size="xl"
-            onClick={() => props.fetchQuestions("medium")}
+            onClick={() => props.fetchQuestions("Medium")}
             class="w-full"
           >
             <Brain class="mr-2 h-5 w-5" />
@@ -211,7 +211,7 @@ const HomeSection = (props) => (
           <Button
             variant="hero"
             size="xl"
-            onClick={() => props.fetchQuestions("hard")}
+            onClick={() => props.fetchQuestions("Hard")}
             class="w-full bg-white hover:bg-white/90 text-primary"
           >
             <Trophy class="mr-2 h-5 w-5" />
